@@ -3,7 +3,7 @@ export interface Subject {
   name: string;
   color: string;
   targetHours: number;
-  icon?: '📚' | '💻' | '🧮' | '🎨' | '🏥' | '📖' | '🎓' | '🔬';
+  icon?: '📚' | '💻' | '🧮' | '🎨' | '🏥' | '📖' | '🎓' | '🔬' | '⚗️';
 }
 
 export interface StudySession {
